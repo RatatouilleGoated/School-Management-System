@@ -1,1 +1,1 @@
-# School-Management-System
+# Campus core
